@@ -8,7 +8,7 @@ public class RectanglePerimeter {
 	int length = 13;
 	int permimeter = 0;
 	int perimeter = 2*(width)+ 2*(length);
-	System.out.print(perimeter);
+	System.out.println(perimeter);
 	
 		
 	}
